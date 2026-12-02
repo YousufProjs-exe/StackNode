@@ -1,25 +1,32 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>StackNode</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
+    <header>
+        <p class="site-name">StackNode</p>
+        <p class="tagline">A quiz app for CSE students to test their knowledge.</p>
+    </header>
 
-    <h1>StackNode</h1>
-    <p>A quiz app for CSE students.</p>
+    <main>
+            <h1>Choose a subject</h1>
+            <p class="description">Pick a subject to practice.</p>
 
-    <hr>
+            <div class="subjects">
+                <a href="subjects/java.html">Java</a>
+                <a href="subjects/python.html">Python</a>
+                <a href="subjects/rdbms.html">RDBMS</a>
+                <a href="subjects/cns.html">CNS</a>
+                <a href="subjects/os.html">Operating Systems</a>
+                </div>
+    </main>
 
-    <h2>Select your year</h2>
-
-    <button onclick="selectYear(1)">1st Year</button>
-    <button onclick="selectYear(2)">2nd Year</button>
-    <button onclick="selectYear(3)">3rd Year</button>
-
-    <p id="message"></p>
-
-    <script src="script.js"></script>
-
+    <footer>
+        StackNode &copy; 2026 and ill add more subjects soon.
+    </footer>
 </body>
 </html>
